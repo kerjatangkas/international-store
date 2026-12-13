@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover practical digital resources for a calmer, more organized and productive workday.">
+  <title>Kerja Tangkas | Digital Resources for Better Work</title>
+
+  <style>
+    :root {
+      --dark: #18352d;
+      --green: #315b49;
+      --lime: #d7ed91;
+      --cream: #f8f7f0;
+      --white: #ffffff;
+      --muted: #68776e;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--cream);
+      color: var(--dark);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    header {
+      padding: 20px 0;
+      background: var(--cream);
+      border-bottom: 1px solid #e9e9df;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: var(--green);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover {
+      color: var(--green);
+    }
+
+    .nav-button {
+      background: var(--dark);
+      color: white;
+      padding: 11px 20px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .hero {
+      padding: 95px 0 90px;
+      background:
+        radial-gradient(circle at 85% 20%, #e6edcf 0, transparent 28%),
+        var(--cream);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      align-items: center;
+      gap: 65px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: #e9eedb;
+      color: var(--green);
+      padding: 7px 14px;
+      border-radius: 30px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 6vw, 68px);
+      line-height: 1.08;
+      letter-spacing: -3px;
+      margin-bottom: 24px;
+    }
+
+    h1 span {
+      color: var(--green);
+    }
+
+    .hero-text {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 530px;
+      margin-bottom: 32px;
+    }
+
+    .primary-button {
+      display: inline-block;
+      background: var(--dark);
+      color: white;
+      padding: 16px 26px;
+      border-radius: 40px;
+      font-size: 14px;
+      font-weight: 700;
+      transition: 0.2s;
+    }
+
+    .primary-button:hover {
+      background: var(--green);
+      transform: translateY(-2px);
+    }
+
+    .hero-note {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 17px;
+    }
+
+    .hero-visual {
+      background: var(--dark);
+      border-radius: 28px;
+      padding: 28px;
+      min-height: 370px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 25px 60px #18352d20;
+    }
+
+    .visual-label {
+      color: var(--lime);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .visual-title {
+      color: white;
+      font-size: 38px;
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .visual-bottom {
+      border-top: 1px solid #ffffff35;
+      padding-top: 20px;
+      color: #d7e2d7;
+      font-size: 13px;
+    }
+
+    .benefits {
+      padding: 35px 0;
+      background: var(--dark);
+      color: white;
+    }
+
+    .benefit-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      text-align: center;
+    }
+
+    .benefit-grid div {
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .benefit-grid span {
+      display: block;
+      font-size: 23px;
+      margin-bottom: 7px;
+    }
+
+    section.content-section {
+      padding: 90px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 45px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(30px, 4vw, 43px);
+      line-height: 1.2;
+      letter-spacing: -1.5px;
+      margin-bottom: 16px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+    }
+
+    .product-card {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: white;
+      border: 1px solid #ebecdf;
+      border-radius: 25px;
+      overflow: hidden;
+      box-shadow: 0 15px 45px #18352d0a;
+    }
+
+    .product-art {
+      background: #e6edcf;
+      min-height: 380px;
+      padding: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .book-cover {
+      background: var(--dark);
+      color: white;
+      width: 220px;
+      min-height: 285px;
+      padding: 26px;
+      box-shadow: 12px 14px 0 #315b4935;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transform: rotate(-4deg);
+    }
+
+    .book-cover small {
+      color: var(--lime);
+      font-size: 10px;
+      letter-spacing: 2px;
+    }
+
+    .book-cover strong {
+      font-size: 29px;
+      line-height: 1.15;
+    }
+
+    .book-cover span {
+      font-size: 10px;
+      color: #dce8da;
+    }
+
+    .product-info {
+      padding: 45px;
+      align-self: center;
+    }
+
+    .product-info h3 {
+      font-size: 32px;
+      line-height: 1.2;
+      margin: 12px 0 17px;
+    }
+
+    .product-info p {
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+
+    .product-info ul {
+      list-style: none;
+      margin-bottom: 28px;
+    }
+
+    .product-info li {
+      margin: 10px 0;
+      font-size: 14px;
+    }
+
+    .product-info li::before {
+      content: "✓";
+      color: var(--green);
+      font-weight: 800;
+      margin-right: 10px;
+    }
+
+    .product-tag {
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+    }
+
+    .about {
+      background: #edf0e5;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .about h2 {
+      font-size: 39px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      letter-spacing: -1.5px;
+    }
+
+    .about p {
+      color: var(--muted);
+      margin-bottom: 15px;
+    }
+
+    .about-box {
+      background: var(--dark);
+      border-radius: 24px;
+      padding: 45px;
+      color: white;
+    }
+
+    .about-box h3 {
+      font-size: 25px;
+      margin-bottom: 15px;
+    }
+
+    .about-box p {
+      color: #d7e2d7;
+    }
+
+    .faq-list {
+      max-width: 750px;
+      margin: auto;
+    }
+
+    details {
+      border-bottom: 1px solid #dedfd5;
+      padding: 20px 0;
+    }
+
+    summary {
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    details p {
+      color: var(--muted);
+      padding-top: 13px;
+      font-size: 14px;
+    }
+
+    footer {
+      padding: 45px 0;
+      background: var(--dark);
+      color: white;
+      text-align: center;
+    }
+
+    footer p {
+      color: #d7e2d7;
+      font-size: 13px;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 760px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding: 65px 0;
+      }
+
+      .hero-grid,
+      .product-card,
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-grid {
+        gap: 40px;
+      }
+
+      .hero-visual {
+        min-height: 300px;
+      }
+
+      .benefit-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      section.content-section {
+        padding: 65px 0;
+      }
+
+      .product-info {
+        padding: 30px;
+      }
+
+      .about-box {
+        padding: 30px;
+      }
+
+      h1 {
+        letter-spacing: -2px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo">KERJA <span>TANGKAS.</span></a>
+
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#product">Our Product</a>
+        <a href="#about">About Us</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a href="#product" class="nav-button">Explore Products →</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+
+        <div>
+          <span class="eyebrow">DIGITAL RESOURCES FOR BETTER WORK</span>
+
+          <h1>
+            Make room for
+            <span>better work.</span>
+          </h1>
+
+          <p class="hero-text">
+            Discover practical digital resources designed to help you
+            create a calmer, more organized and more intentional workday.
+          </p>
+
+          <a href="#product" class="primary-button">
+            Discover Our Products →
+          </a>
+
+          <span class="hero-note">
+            Simple ideas. Practical resources. Better everyday routines.
+          </span>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-label">KERJA TANGKAS COLLECTION</div>
+
+          <div class="visual-title">
+            A better workday starts with a better plan.
+          </div>
+
+          <div class="visual-bottom">
+            Thoughtful digital resources for modern everyday life.
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="container benefit-grid">
+        <div>
+          <span>✦</span>
+          Practical Digital Resources
+        </div>
+        <div>
+          <span>◎</span>
+          Designed for Everyday Use
+        </div>
+        <div>
+          <span>↗</span>
+          Simple and Actionable Ideas
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="product">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">FEATURED COLLECTION</span>
+          <h2>Small changes can make a big difference.</h2>
+          <p>
+            Explore digital resources created to make your everyday
+            work experience simpler and more intentional.
+          </p>
+        </div>
+
+        <div class="product-card">
+
+          <div class="product-art">
+            <div class="book-cover">
+              <small>KERJA TANGKAS PRESENTS</small>
+              <strong>The Calm Office</strong>
+              <span>A digital resource for a better workday.</span>
+            </div>
+          </div>
+
+          <div class="product-info">
+            <span class="product-tag">DIGITAL RESOURCE</span>
+
+            <h3>The Calm Office</h3>
+
+            <p>
+              Create a more peaceful and organized workspace.
+              Discover practical ideas to bring more clarity
+              and intention into your daily work.
+            </p>
+
+            <ul>
+              <li>Digital product in English</li>
+              <li>Practical and easy-to-follow guidance</li>
+              <li>Designed for modern work routines</li>
+            </ul>
+
+            <a href="#about" class="primary-button">
+              Learn More →
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section about" id="about">
+      <div class="container about-grid">
+
+        <div>
+          <span class="eyebrow">ABOUT KERJA TANGKAS</span>
+
+          <h2>Better tools for a better everyday experience.</h2>
+
+          <p>
+            Kerja Tangkas creates practical digital resources
+            designed to help people work smarter, stay organized
+            and make everyday routines feel more manageable.
+          </p>
+
+          <p>
+            Our goal is simple: turn useful ideas into resources
+            you can actually use in your daily life.
+          </p>
+        </div>
+
+        <div class="about-box">
+          <h3>Less complexity. More clarity.</h3>
+          <p>
+            We believe useful resources should be easy to understand,
+            practical to apply and thoughtfully designed.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="content-section" id="faq">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">HELP CENTER</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>Some helpful information about our digital products.</p>
+        </div>
+
+        <div class="faq-list">
+
+          <details>
+            <summary>What is a digital product?</summary>
+            <p>
+              A digital product is an online resource that can be
+              delivered electronically, such as a guide, workbook
+              or downloadable template.
+            </p>
+          </details>
+
+          <details>
+            <summary>Will your products be available in English?</summary>
+            <p>
+              Yes. This international store is designed for
+              English-speaking customers.
+            </p>
+          </details>
+
+          <details>
+            <summary>How can I purchase a product?</summary>
+            <p>
+              Our online checkout and payment options will be
+              available once the store launch is complete.
+            </p>
+          </details>
+
+          <details>
+            <summary>How will digital products be delivered?</summary>
+            <p>
+              Digital delivery information will be provided
+              during the checkout process.
+            </p>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="logo">KERJA <span>TANGKAS.</span></div>
+      <p>Practical digital resources for a better everyday work experience.</p>
+      <p>© <span id="year"></span> Kerja Tangkas. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
